@@ -1,0 +1,226 @@
+#ruffle-form-show {
+    justify-content: flex-end;
+    margin: 0 auto;
+    text-align: center;
+    background: url("bg.jpg") no-repeat;
+    background-size: cover;
+    padding: 47px 20px;
+    max-width: 1200px;
+    border-radius: 20px;
+}
+
+.ruffle-form-title {
+    font-family: "Inter", sans-serif !important;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 110%;
+    text-transform: uppercase;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 12px !important;
+}
+
+#ruffle-form-show .ruffle-form-img {
+    display: block;
+    width: 90%;
+    max-width: 350px;
+    margin: 0 auto 20px;
+}
+
+#ruffle-form-show .ruffle-form-text {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 14px;
+}
+
+#ruffle-form-show .ruffle-form-timer {
+    color: #CC5023;
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 700;
+}
+
+#ruffle-form-show .ruffle-form-price {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 8px;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+#ruffle-form-show .ruffle-form-price__new {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 110%;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+}
+
+#ruffle-form-show #appeared-form {
+    text-align: center;
+}
+
+#ruffle-form-show #appeared-form .appeared-form-group label {
+    display: block;
+}
+
+#ruffle-form-show #appeared-form select,
+#ruffle-form-show #appeared-form input {
+    width: 100%;
+    max-width: 280px;
+    height: 51px;
+    line-height: 45px;
+    background: #fff;
+    padding: 0 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 12px;
+    color: rgba(27, 27, 27, 0.5);
+}
+
+#ruffle-form-show #appeared-form input:focus {
+    border-color: #333;
+}
+
+#ruffle-form-show #appeared-form .appeared-form-btn {
+    font-family: "Inter", sans-serif !important;
+    background: #CC5023;
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    text-align: center;
+    padding: 12px 20px 11px;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 auto;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    margin-top: 4px;
+}
+
+#ruffle-form-show #appeared-form .appeared-form-btn:hover {
+    background: #f10000;
+}
+
+#ruffle-form-show #appeared-form .appeared-form-footnote {
+    font-size: 16px;
+    margin-top: 3px;
+}
+
+.ruffle-form-block {
+    max-width: 385px;
+}
+
+.ruffle-form-price__old {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 110%;
+    text-decoration: line-through;
+    text-align: center;
+    color: #ffffff;
+    opacity: 0.5;
+}
+
+.br_1 {
+    display: block;
+}
+
+.br_2 {
+    display: none;
+}
+
+@media (max-width: 1100px) {
+    .br_1 {
+        display: none;
+    }
+
+    .br_2 {
+        display: block;
+    }
+
+    #ruffle-form-show {
+        background: url("bg-mob.jpg") no-repeat center;
+        background-size: cover;
+        background-position: top center;
+        flex-direction: column;
+        padding: 32px 20px 32px 20px;
+        border-radius: 20px 20px 0 0;
+        align-items: center;
+        max-width: 360px;
+    }
+
+    .ruffle-form-title {
+        margin-bottom: 301px !important;
+        font-size: 21px;
+    }
+
+    #ruffle-doors .ruffle-doors-container .ruffle-door {
+        width: 142px;
+        height: 239px;
+    }
+
+    #ruffle-door1 {
+        width: 103px;
+        height: 208px;
+    }
+
+    #ruffle-door2 {
+        width: 109px;
+        height: 208px;
+    }
+
+    #ruffle-door3 {
+        width: 109px;
+        height: 208px;
+    }
+
+    .ruffle-door-img {
+        top: 27px;
+        left: 17px;
+    }
+
+    .open.ruffle-door::after {
+        top: 29px;
+        left: 25px;
+        width: 87px;
+        height: 193px;
+    }
+
+    .ruffle-door::before {
+        width: 180px;
+        height: 180px;
+    }
+
+    #ruffle-doors .ruffle-doors-container .ruffle-door .ruffle-door__discount {
+        font-size: 50px;
+    }
+
+    #ruffle-form-show #appeared-form select,
+    #ruffle-form-show #appeared-form input {
+        max-width: 320px;
+    }
+
+    #ruffle-form-show #appeared-form .appeared-form-btn {
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 479px) {
+    .ruffle-form-price {
+        flex-direction: column;
+    }
+}

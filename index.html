@@ -1,0 +1,941 @@
+<!DOCTYPE html><html><head>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+  <title>Хуан Хун</title>
+  <link rel="shortcut icon" href="assets/prod-fav.png" type="image/x-icon">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/door.css">
+  <link rel="stylesheet" href="assets/form.css">
+
+  <script>
+    function dtime_nums(d) {
+      var now = new Date();
+      now.setDate(now.getDate() + d);
+      document.write(
+        (now.getDate() < 10 ? '0' : '') + now.getDate() + "." +
+        ((now.getMonth() + 1) < 10 ? '0' : '') + (now.getMonth() + 1) + "." +
+        now.getFullYear()
+      );
+    }
+  </script>
+  <script src="assets/jquery.min.js"></script>
+  <!-- Yandex.Metrika -->
+  <script type="text/javascript">
+     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+     m[i].l=1*new Date();
+     for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+     k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+     (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+     ym(108239442,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/108239442" style="position:absolute;left:-9999px;" alt=""/></div></noscript>
+</head>
+
+<body>
+  <div id="app">
+    <div class="App App--isMaterial">
+      <div class="App-header">
+        <header class="Header" role="banner">
+          <div class="Header-left">
+            <div class="Header-meduzaLogo">
+              <a class="MeduzaLogo to_form" href="#" target="_blank">
+                <div class="SvgIcon SvgIcon--inherit SvgIcon--meduzaLogo">
+                  <svg class="header__logo-image" fill="#000000" x="0" y="0" viewBox="0 0 111 31.8" xml:space="preserve">
+                    <g>
+                      <path d="M27.4,0.6v30.7h-8V19.1H8v12.2H0V0.6h8v11.4h11.4V0.6H27.4z"></path>
+                      <path d="M63.4,15.9C63.4,25,58,31.8,48,31.8c-9.9,0-15.4-6.8-15.4-15.9C32.7,6.8,38.1,0,48,0
+                            C58,0,63.4,6.8,63.4,15.9z M55.2,15.9c0-5.2-2.4-8.9-7.2-8.9s-7.2,3.7-7.2,8.9c0,5.2,2.4,8.9,7.2,8.9S55.2,21.1,55.2,15.9z">
+                      </path>
+                      <path d="M84.9,0.6h7.7v11.5H98l4.6-11.5h8l-6.1,15.1l6.5,15.6h-8l-4.9-12h-5.4v12h-7.7v-12h-5.4l-4.9,12h-8
+                            l6.5-15.6L67,0.6h8l4.6,11.5h5.3V0.6z"></path>
+                    </g>
+                  </svg>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="Header-center">
+            <div class="Header-menu">
+              <nav class="Menu" role="navigation">
+                <div class="Menu-item"><a class="Menu-link to_form" href="#">Статьи</a></div>
+                <div class="Menu-item"><a class="Menu-link to_form" href="#">Расследования </a></div>
+                <div class="Menu-item"><a class="Menu-link to_form" href="#">Новости </a></div>
+                <div class="Menu-item"><a class="Menu-link to_form" href="#">Личные истории</a></div>
+              </nav>
+            </div>
+          </div>
+          <div class="Header-right">
+            <ul class="social">
+              <li class="social__item"><a target="_blank" rel="noopener" href="#" class="social__item-link to_form"><span class="icon icon--vkontakte" title="vkontakte"></span></a></li>
+              <li class="social__item"><a target="_blank" rel="noopener" href="#" class="social__item-link to_form"><span class="icon icon--telegram" title="telegram"></span></a></li>
+              <li class="social__item"><a target="_blank" rel="noopener" href="#" class="social__item-link to_form"><span class="icon icon--zen" title="zen"></span></a></li>
+              <li class="social__item"><a target="_blank" rel="noopener" href="#" class="social__item-link to_form"><span class="icon icon--flipboard" title="flipboard"></span></a></li>
+            </ul>
+          </div>
+        </header>
+      </div>
+      <main class="App-content" role="main">
+        <div class="Material Material--feature Material--default">
+          <div class="Material-container">
+            <div class="Material-shadow Material-shadow--top"></div>
+            <div class="MediaMaterial MediaMaterial--fullWidth">
+              <div class="MediaMaterial-header">
+                <div class="MediaMaterial-tag"><span class="MaterialTag MaterialTag--medium MaterialTag--solid">Личные
+                    истории</span>
+                </div>
+                <div class="MediaMaterial-meta">
+                  <div class="MaterialMeta MaterialMeta--source">Олег Львович Назаров</div>
+                  <div class="MaterialMeta MaterialMeta--time"><span class="date-14 time" data-format="dd month yyyy">
+
+                      <script type="text/javascript">
+                        dtime_nums(-7)
+
+                      </script>
+                    </span>
+                  </div>
+                </div>
+                <div class="MediaMaterialHeader">
+                  <h1 class="MediaMaterialHeader-title"><span class="MediaMaterialHeader-first">
+                      <span class="red">«РАЗ В МЕСЯЦ — ЭТО НЕ ЖИЗНЬ. ДАЖЕ ЕСЛИ ТЕБЕ ЗА 60!»</span> РАССКАЗЫВАЮ, КАК
+                      БЫСТРО, БЕЗ АПТЕК, ВРАЧЕЙ И СТРАШНЫХ ПОБОЧЕК Я ВЕРНУЛ СЕБЕ ПОТЕНЦИЮ.
+                    </span><span class="MediaMaterialHeader-separator"> </span></h1>
+                </div>
+              </div>
+              <div class="MediaMaterial-body">
+                <div class="MediaMaterial-materialContent">
+                  <div class="MaterialContent MaterialContent--bannerless">
+                    <div class="DangerousHTML">
+                      <div class="Body">
+                        <div class="main-block">
+                          <header>
+                            <h3>
+                              Нашел средство, которое быстро восстанавливает мужскую силу и возвращает к жизни.
+                              Прочитайте обязательно!
+                            </h3>
+                            <center>
+                              <img src="assets/image3.jpg" alt="">
+                            </center>
+                          </header>
+                          <div class="text js-mediator-article">
+                            <p></p>
+                            <div class="textContent" id="hypercontext">
+                              <p>Меня зовут Олег Львович Назаров, мне 63 года. Я живу в небольшом городе Камышлов,
+                                Свердловская область.</p>
+                              <p>Обычный мужик, без особых заморочек. Всю жизнь работал, воспитал детей, с женой вместе
+                                уже больше 30 лет. Живём спокойно, ровно, без скандалов. И вроде бы всё хорошо, но в
+                                один момент посчитал кое-что и понял: <b>с женой у нас так давно ничего не было, что я и
+                                  мужчиной-то уже быть перестал.</b> Вот об этом и хочу рассказать. Может, кто-то узнает
+                                себя и поймёт — ещё не всё потеряно.</p>
+                              <p style="font-size: 1.3em;"><b>«Сперва близость стала реже. Потом совсем пропала»</b></p>
+                              <p>Сейчас понимаю, что первые звоночки были ещё года два назад. Всё как-то пошло на спад —
+                                то желание исчезло, то не встаёт как надо, то… заканчиваю слишком быстро. Сначала не
+                                придавал значения — думал, ну, устал или возраст уже не тот. Потом понял: <b>раз в месяц
+                                  —</b> <b class="red">это уже не жизнь, это просто существование</b>. И ведь самое
+                                обидное — желание есть, а возможности нет. Я не могу! Хочу, но не могу! А жена рядом —
+                                смотрит с сочувствием. Даже не упрекает, просто видно: ей меня жалко. И это добивает
+                                сильнее, чем любые слова.</p>
+                              <center>
+                                <img src="assets/image8.jpg" alt="">
+                              </center>
+                              <p>Чего я только не пробовал! И таблетки, и капли, и эти «возбудители». В аптеке все одно
+                                и то же: обещают, обещают, а эффекта ноль. От пилюлек этих вроде и возбуждение есть, но
+                                пока туда-сюда, пока жена ляжет — и всё. Как вспыхнуло, так и погасло. А потом давление
+                                скачет, сердце колотится, башка трещит. Бросил я это всё. И стал говорить себе: <b>ну
+                                  все, старость пришла. Смирись.</b></p>
+                              <p>Но внутри себя принять этого все-таки не мог. Да и врачи всё списывают на возраст, а
+                                я-то себя знаю. Силы есть, интерес к жизни есть. Просто что-то в организме сломалось, и
+                                его надо настроить обратно.</p>
+                              <p style="font-size: 1.3em;"><b>«Конечно, я сразу не поверил, что капсулы мне помогут»</b>
+                              </p>
+                              <p>Честно, когда я прочитал про <b>“Хуан Хун”</b>, особой надежды ни на что у меня не
+                                было. Просто увидел в Интернете отзыв, который меня и зацепил: мужик рассказал, как сам
+                                всё перепробовал, и только с этим средством смог восстановиться. Ну, думаю, снова что-то
+                                впарить хотят. А потом смотрю — на другом сайте уже другой мужик рассказывает про этот
+                                “Хуан Хун” и тоже хвалит. Даже на форум врачей залез, чтобы посмотреть, что они пишут.
+                              </p>
+                                 <center>
+                                <img src="assets/prod.png" alt="" style="width: 400px;">
+                              </center>
+                              <p>Прочитал, изучил состав — всё натуральное, без химии. Да и врачи между собой обсуждают
+                                “Хуан Хун” так, что видно: они и сами не ожидали, что это такое средство эффективное и
+                                безопасное к тому же.</p>
+                              <p>Тогда подумал: была не была, закажу! Оставил заявку у производителя, перезвонили они
+                                мне. Главное, что подкупило — <b>голос у специалиста был спокойный, уверенный. Не
+                                  впаривал, не уговаривал. Просто рассказал все честно, что как работает. На все вопросы
+                                  ответил, всё по-человечески.</b> Ну я и решил: раз даже врачи говорят, что эффект есть
+                                — надо пробовать.</p>
+                              <center>
+                                <img src="assets/image14.jpg" alt="" style="width: 400px;">
+                              </center>
+                              <p>Пришел заказ мой быстро. Всё в нормальной упаковке — не как я видел бывает у людей:
+                                какие-то подозрительные измятые коробки, в которых крышки у флаконов вскрыты и половина
+                                вылилась. Здесь всё чётко, коробки с капсулами аккуратные, с документами, с инструкцией.
+                                Думаю — уже плюс. Начал пить по одной капсуле 2 раза в день, как написано. Сначала
+                                появилось просто ощущение тепла внизу живота. Потом — <b>по утрам появились намёки.</b>
+                              </p>
+                              <p>Вот сплю, и вдруг в четыре утра там что-то просыпается. Как будто организм вспомнил,
+                                что он мужской. Я жене говорю: «Жди. Что-то начинается». И точно — с каждым днём лучше.
+                              </p>
+                              <p>Сначала пошли мелочи: легче в туалет ходить стало, струя, извиняюсь за выражение,
+                                мощнее. А раньше чуть ли не по капле давил. Напор стал как в молодости, ничего не жжёт,
+                                не тянет. Потом и <b>эрекция стала стойкой, уверенной</b>. Не как раньше, на 2 минуты, а
+                                по-настоящему. И главное — <b>без скачков давления, без головокружения, без этой паники,
+                                  что «упадёт» в самый ответственный момент.</b></p>
+                              <center>
+                                <img src="assets/image10.jpg" alt="" style="width: 400px;">
+                              </center>
+                              <p>Позвонили, кстати, спросили, как у меня дела, не пропускаю ли. Говорю — да вы что,
+                                наконец-то эффект пошел, теперь каждый день как по расписанию. Они мне объяснили:
+                                сначала воспаление уйдёт, потом очищение начнётся. А потом, как в «эффекте домино» и
+                                другие органы и системы в порядок начнут приходить.</p>
+                              <p><b class="red">1. Здоровая простата</b></p>
+                              <p>После полного курса Хуан Хуна восстанавливается работа предстательной железы.
+                                Устраняется воспаление, налаживается кровоснабжение органа. Уходит боль, жжение и другие
+                                неприятные ощущения.</p>
+                              <p><b class="red">2. Восстановление мочевыделительной системы</b></p>
+                              <p>Хуан Хун восстанавливает нормальное мочеиспускание, улучшает уродинамику, снижает объем
+                                остаточной мочи. Проходят боли и рези при мочеиспускании, мочевой пузырь работает как
+                                часы.</p>
+                              <p><b class="red">3. «Каменная» эрекция в любом возрасте!</b></p>
+                              <p>Благодаря действию компонентов средства, нормализуется кровообращение в малом тазу.</p>
+                              <ul>
+                                <li>Эрекция становится регулярной и крепкой.</li>
+                                <li>Продлевается половой акт.</li>
+                                <li>Улучшается качество спермы.</li>
+                                <li>Ощущения при близости становятся сильнее.</li>
+                              </ul>
+                              <p><b class="red">4. Устранение отеков</b></p>
+                              <p>При курсовом приеме Хуан Хуна восстанавливается правильная работа почек и жидкостный
+                                обмен в организме. Почки перестают задерживать воду, и отпадает необходимость принимать
+                                мочегонные.</p>
+
+                              <p style="font-size: 1.3em;"><b>«Я снова стал мужчиной! Настоящим»</b></p>
+                              <p>Вскоре я понял: <b>я не просто от симптомов импотенции избавляюсь — я
+                                  восстанавливаюсь.</b> Половой орган налился, стал крепким, даже в объёме прибавил. А
+                                главное — могу все контролировать. Хочешь — ускорился. Хочешь — остановился. Думаешь не
+                                о том, чтобы «успеть», а чтобы обоим было хорошо.</p>
+                              <p>Жена в глаза смотрит и улыбается. Говорит: «Ты как будто стал моложе». А я и сам
+                                чувствую — <b>тело как будто новое, настроение другое</b>. Даже в быту сил больше, спина
+                                не тянет. Работать хочется, двигаться.</p>
+                              <center>
+                                <img src="assets/image1.jpg" alt="">
+                              </center>
+                              <p>И главное — <b>всё это без побочек, без химии, без риска</b>. У меня ведь давление,
+                                холестерин, я статины пью. А эти капсулы организм не ломают, а перенастраивают. Мочевой
+                                пузырь, простата, сосуды — всё чистится, всё оживает. Это чувствуется каждой клеткой.
+                              </p>
+                              <p style="font-size: 1.3em;"><b>«Сейчас живу, как хочется. А не как приходится»</b></p>
+                              <p>Я не врач. Я обычный человек. Но я точно знаю: <b>если бы я тогда не решился, сейчас бы
+                                  уже дотерпелся до простатита, а то и чего похуже.</b> Всё последствия застоя крови в
+                                тазу я уже изучил вдоль и поперёк.</p>
+                              <p>Сейчас мне 63. И я <b>живу как мужчина, а не как тень самого себя</b>. Половая жизнь
+                                есть. Контроль есть. Восстановление — быстрое, как в молодости. Даже за ночь — не один
+                                раз. И это без преувеличений.</p>
+                              <p>Я очень рад, что тогда не махнул рукой. Что <b>поверил и попробовал “Хуан Хун”</b>. И
+                                теперь могу честно сказать: <b>да, он работает. Не мгновенно, не по-волшебству
+                                  какому-то, а по-настоящему. Сначала очищает, потом восстанавливает, потом — даёт силу
+                                  жить.</b></p>
+                                       <div class="recovery">
+                <div class="recovery__top">
+                  <div class="recovery__title"><span>3 этапа</span> восстановления</div>
+                  <div class="recovery__top-line"></div>
+                  <div class="recovery__subtitle">методика восстановления мужского здоровья по месяцам</div>
+                </div>
+                <div class="recovery__block">
+                  <div class="recovery__border"></div>
+                  <div class="recovery__item">
+                       <div class="recovery__row">
+                    <div class="recovery__num">1</div>
+                    <div class="recovery__main">
+                      <div class="recovery__main-top">
+                        <div class="recovery__main-title">Очищение организма</div>
+                        <div class="recovery__main-months">1 месяц</div>
+                      </div>
+                      <div class="recovery__main-text">
+                        В первые 20 дней <span>Хуан Хун</span> очищает организм и улучшает кровообращение. К вам вернётся утренняя эрекция. Появится лёгкость, желание, уверенность. Половой акт длится дольше, исчезают срывы, появляется тонус в мышцах и Вы почувствуете больше энергии в теле. 
+                      </div>
+                        <div class="recovery__main-bottom">
+                        <div class="recovery__main-effect">
+                          <img src="assets/check.svg" alt="">
+                          <span>Увеличение энергии</span>
+                        </div>
+                           <div class="recovery__main-effect">
+                          <img src="assets/check.svg" alt="">
+                          <span>Повышение тонуса</span>
+                        </div>
+                           <div class="recovery__main-effect">
+                          <img src="assets/check.svg" alt="">
+                          <span>Улучшается кровообращение</span>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                  </div>
+               
+                </div>
+                <div class="recovery__vertical"></div>
+                <div class="recovery__block">
+                  <div class="recovery__border"></div>
+
+                  <div class="recovery__item">
+<div class="recovery__row">
+                    <div class="recovery__num">2</div>
+                    <div class="recovery__main">
+                      <div class="recovery__main-top">
+                        <div class="recovery__main-title">Восстановление гормонов</div>
+                        <div class="recovery__main-months">2 месяц</div>
+                      </div>
+                      <div class="recovery__main-text">
+                       На второй месяц  организм переходит к восстановлению мужских гормонов. В этот период: нормализуется выработка тестостерона. У вас повышается чувствительность, сексуальные ощущения становятся ярче и насыщеннее, половой акт становится дольше и под контролем.
+                      </div>
+                      <div class="recovery__main-bottom">
+                        <div class="recovery__main-effect">
+                          <img src="assets/check.svg" alt="">
+                          <span>Выработка тестостерона</span>
+                        </div>
+                         <div class="recovery__main-effect">
+                          <img src="assets/check.svg" alt="">
+                          <span>Повышение чувствительности</span>
+                        </div>
+                     
+                      </div>
+
+                    </div>
+                  </div>
+                  </div>
+                  
+                </div>
+                <div class="recovery__vertical"></div>
+                     <div class="recovery__block">
+                  <div class="recovery__border"></div>
+                  <div class="recovery__item">
+                      <div class="recovery__row">
+                    <div class="recovery__num">3</div>
+                    <div class="recovery__main">
+                      <div class="recovery__main-top">
+                        <div class="recovery__main-title">Закрепление результата</div>
+                        <div class="recovery__main-months">3 месяц</div>
+                      </div>
+                      <div class="recovery__main-text">
+             На этом этапе активные компоненты накапливаются, и организм уже работает в обновленном режиме. Итог: уверенность в себе, ощущение контроля над телом и эмоциями. Профилактика возрастных проблем, аденомы простаты, онкологии и общее омоложение мочеполовой системы. Результат закрепляется, эрекция происходит естественно, крепкая, такая же, как 8–10 лет назад.
+                      </div>
+                      <div class="recovery__main-bottom">
+                        <div class="recovery__main-effect">
+                          <img src="assets/check.svg" alt="">
+                          <span>Уверенность в себе</span>
+                        </div>
+                         <div class="recovery__main-effect">
+                          <img src="assets/check.svg" alt="">
+                          <span>Ощущение контроля</span>
+                        </div>
+                       
+                      </div>
+
+                    </div>
+                  </div>
+                  </div>
+                
+                </div>
+              </div>
+                              <p>Если вы узнали себя в моей истории — не тяните. Не ждите, пока «искра» совсем погаснет.
+                                В любом возрасте можно все вернуть. Я тому пример.</p>
+                              <p><b>Спасибо тем, кто сделал этот продукт. Спасибо тем, кто подсказал. Вы мне жизнь
+                                  вернули.</b></p>
+                              <p><b>P.S.</b> Да, ещё расскажу, как и где заказывал. Брал капсулы у производителя, потому
+                                что здоровье дороже, а тут все документы и сертификаты в наличии. Вышло дешевле, чем
+                                “волшебные пилюли”. А сейчас ещё лучше — розыгрыш скидок проводят. Можно даже при заказе
+                                курса 100% скидку на упаковку по акции выиграть. Оставлю вам тут розыгрыш, только он
+                                неделю всего идёт с <b class="js-date-7">19.03.2026</b> до <b class="js-date">26.03.2026</b>
+                                <b>(включительно)</b>, так что не зевайте.
+                              </p>
+                              <div class="zakaz"></div>
+                              <div class="cta" id="pluginCta">
+                                <div class="door">
+                                  <h2 class="door__title">Угадай, за какой дверью скидка <span class="price_land_discount">100</span>%</h2>
+                                  <div class="door__container">
+                                    <div class="door__item" data-index="0">
+                                      <p class="door__item-discount" data-discount="0">50%</p>
+                                      <img class="door__item-img" src="assets/door__hero-1--new.png" alt="Дверь-1">
+                                    </div>
+                                    <div class="door__item" data-index="1">
+                                      <p class="door__item-discount" data-discount="1">100%</p>
+                                      <img class="door__item-img" src="assets/door__hero-2--new.png" alt="Дверь-2">
+                                    </div>
+                                    <div class="door__item" data-index="2">
+                                      <p class="door__item-discount" data-discount="2">25%</p>
+                                      <img class="door__item-img" src="assets/door__hero-3--new.png" alt="Дверь-3">
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="order order_block">
+                                  <div class="ruffle-form-show" id="ruffle-form-show" style="display: flex">
+                                    <div class="ruffle-form-block" id="scroll">
+                                      <div class="ruffle-form-title">Заполните форму заказа, получите Хуан Хун</div>
+                                      <div class="ruffle-form-text">
+                                        Все, что Вам нужно — это ввести имя и номер телефона. <span class="br_1"></span>
+                                        Поторопитесь!<span class="br_2"></span> У Вас осталось времени:
+                                        <span class="ruffle-form-timer"><span id="orderMinute">10</span> <span>:</span> <span id="orderSecond">00</span></span>
+                                      </div>
+                                      <div class="ruffle-form-price">
+                                        <s class="ruffle-form-price__old"> <span class="old_price_val old_price">9190</span> <span class="old_price_cur currency_price">руб.</span> </s>
+                                        <div class="ruffle-form-price__new"><span class="new_price_val new_price">БЕСПЛАТНО</span></div>
+                                      </div>
+                                      <form class="appeared-form" id="appeared-form">
+                                        <div class="appeared-form-group">
+                                          <input type="hidden" name="country" value="RU">
+                                          <input type="hidden" name="comment" value="">
+                                          <input type="text" name="name" class="ym-record-keys" placeholder="Имя" id="name">
+                                          <input type="tel" name="phone" class="ym-record-keys phone-black" placeholder="+7" id="phone">
+                                        </div>
+                                        <button class="appeared-form-btn" type="submit">Получить Хуан Хун</button>
+                                      </form>
+                                    </div>
+                                  </div>
+                                </div>
+
+
+                                <div class="spin">
+                                  <div class="spin__content">
+                                    <h2 class="spin__title">Поздравляем!</h2>
+                                    <p class="spin__text">
+                                      Вы можете получить средство «<span class="spin__text-product">Хуан Хун</span>»
+                                      <span class="price_land_s1 new_price" style="text-transform: uppercase">БЕСПЛАТНО</span>
+                                      по&nbsp;акции!
+                                    </p>
+                                    <a href="#" class="spin__btn to_form">ок</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="box-blue-light">
+                          <h2>Комментарии</h2>
+                          <div class="comments-block comments__kma" style="margin-top: 0px;">
+                            <div class="comment-item comment-hide" style="display: block;">
+                              <img class="ava-img" src="assets/w1.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Андрей Юрловский
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Понимаю Олега Львовича как никто! У меня тоже после 60
+                                  проблемы начались по мужской части. А уж как операцию на сердце сделали - 5 шунтов
+                                  поставили! - так и вовсе хозяйство подниматься перестало. Кто был на моем месте, тот
+                                  знает: когда такие дела, кажется, что жизнь уже кончена, осталось только доживать.
+                                  Прочитал про то, что делают операции, чтобы вернуть мужскую силу. Но как представлю:
+                                  под нож идти, да и по возрасту-то уже не мальчик, да еще сердце слабое, это ж такие
+                                  риски! Как хорошо, что придумали средство, чтоб без влияния на сердце и без операций
+                                  этих страшных.
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-write" style="max-height: 0px; margin: 0px; padding: 0px; border: none;">
+                              <div class=" ">
+                                <p class="loading"><img src="assets/msg1.gif" alt="" width="30px">
+                                  Пользователь печатает сообщение</p>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m1.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Константин Перепелкин
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Андрей, ну и правильно, что на операцию не пошли. Это ж
+                                  какой срам - помереть с трубкой в причинном месте! Лучше <a href="#" target="_blank" class="to_form">Хуан Хун</a> попробовать. Мне он очень помог. Снова ощущаю радости
+                                  семейной жизни после стольких лет “простоя”!
+                                  <br>
+                                  <div class="images-grid">
+                                    <img src="assets/real16.jpg">
+                                    <img src="assets/real16-2.jpg">
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m3.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Сергей Ананьев
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">А кто-нибудь знает, что там в составе такого особенного?
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m2.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Илья Коренев
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Сергей, ну я знаю. Там экстракт тонгкат али, экстракт
+                                  левзеи, экстракт кордицепса, экстракт коры йохимбе… Много всего, я и не знал про
+                                  некоторое компоненты, но как узнал, стал читать про них - все натуральное, все для
+                                  мужского организма полезное.
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m3.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Сергей Ананьев
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Илья, ага я про йохимбе тоже слышал, что для мужского
+                                  организма это первое дело. Да где ж его в наших широтах достанешь?
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m3_1.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Виктор Молчанов
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Вот Олег Львович молодец, взял себя в руки и занялся своим
+                                  здоровьем. А я все никак не соберусь. Все кажется - ну не стоит, так и не надо уже…
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/w-comment__hero-7.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Зинаида Терехова
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Виктор, ну, кроме вас никто о вашем здоровье и не
+                                  позаботиться. Если, конечно, жены нет или она не очень мудрая женщина. Я своему Хуан
+                                  Хун взяла, как увидела, что акция и скидки до <span class="price_land_discount">100</span>%. Вышло выгодно очень.
+                                  <br><img src="assets/real3.jpg" alt="" style="max-width: 450px;">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item answer-item">
+                              <img class="ava-img" src="assets/image2.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Андрей Гаранин
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Вот я тоже заметил, что после курса Хуан Хуна не только
+                                  мужское, но и в целом здоровье укрепляется. Не знаю, как это работает, но у меня даже
+                                  давление выровнялось. И энергии больше появилось, не только в постели, но и для дел на
+                                  даче и в огороде. Очень признателен создателям капсул, вы же людей к жизни
+                                  возвращаете!
+                                  <br><img src="assets/image2.jpg" alt="" style="max-width: 450px;">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/w5.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Дмитрий Козлов
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Согласен, капсулы что надо! Лучшее, что я пробовал!
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m14.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Юрий Водянкин
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">А при каких проблемах Хуан Хун может помочь?</div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m6.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Семен Игошин
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Юрий, да при любых мужских болячках. Я брал для потенции,
+                                  деверь - от простатита, у него воспалилось там. Помогло обоим.
+                                  <br><img src="assets/real1.jpg" alt="" style="max-width: 450px;">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m4.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Игорь Мартынюк
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">А если “скорострел”, может помочь с этим?
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/w7.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Виталий Градов
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Игорь, обязательно поможет! И даже в размере побольше
+                                  станет, состав так хорошо влияет.
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/image11.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Максим Козырев
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">У меня так вышло. В какой-то момент пошли осечки одна за
+                                  одной. Потом вовсе подниматься перестал. Я сначала думал, в жене дело - постарела,
+                                  приелась. Попробовал на сторону - ан нет, все равно не работает орган. Пробовал всякие
+                                  пилюльки из аптеки - да чуть богу душу не отдал. Оказалось, они так на сердце дают!
+                                  Потом нашел про Хуан Хун этот. Долго не решался попробовать, думал, очередной аналог
+                                  Виагры - час удовольствия, а потом несколько дней сердце трепыхается и одышка. Не
+                                  верил, что можно без вреда вернуть силу. Но почитал отзывы других людей, вдохновился,
+                                  начал-таки принимать. Сначала тихо было все, будто и не пью ничего. А потом,
+                                  постепенно, зашевелился! Дальше прям стоять начал крепко и в процессе не падал. И
+                                  ощущения ярче стали. Понял я, что рано жену со счетов списал. Она у меня вполне еще
+                                  огого, стоило только самому здоровье поправить!
+                                  <br><img src="assets/image11.jpg" alt="" style="max-width: 450px;">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/w8.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Татьяна Мартынова
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">О, надо бы отцу их взять. Знаю, что у них с мамой давно уже
+                                  не ладится, да и воспаление простаты врач поставил. А так хочется, чтобы он еще побыл
+                                  активным, пожил в свое удовольствие, да и маму еще порадовал.
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m7.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Илья Кобзарев
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Скажите, а что нужно, чтобы по акции получить? Нужно номера
+                                  паспорта, полиса, еще какие-то цифры?
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/w9.jpeg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Валентин Пыреев
+                                  </div>
+                                  <div class="comment-date" data-num="4"></div>
+                                </div>
+                                <div class="comment-bottom">Илья, да нет, ничего такого не просили. Только имя и
+                                  телефон. Потом перезвонили когда, только спросили куда доставить. Вот, посылку получил
+                                  уже.
+                                  <br>
+                                  <div class="images-grid">
+                                    <img src="assets/real15.jpg">
+                                    <img src="assets/real15-2.jpg">
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m8.jpeg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Михаил Артемов
+                                  </div>
+                                  <div class="comment-date" data-num="3"></div>
+                                </div>
+                                <div class="comment-bottom">Специалистам спасибо. Как и сказал Олег они очень вежливо
+                                  все рассказывают, не давят и не впаривают. Ответили на все мои вопросы и рассчитали
+                                  курс. Спасибо!
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/image13.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Петр Колосов
+                                  </div>
+                                  <div class="comment-date" data-num="3"></div>
+                                </div>
+                                <div class="comment-bottom">Ну а зачем впаривать? Если средство хорошее, его и так брать
+                                  будут. Да еще по акции. Я пробовал, мне помогло. И жена очень довольна!
+                                  <br><img src="assets/image13.jpg" alt="" style="max-width: 450px;">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m12.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Алексей Тарасов
+                                  </div>
+                                  <div class="comment-date" data-num="3"></div>
+                                </div>
+                                <div class="comment-bottom">Да на врачей никакой надежды. Прописывают какие-то дорогущие
+                                  таблетки, от которых шевелится только пока пьешь и то через раз. А стоит прекратить -
+                                  как снова “на полшестова”. Взял <a href="#" target="_blank" class="to_form">Хуан Хун</a>, надеюсь, не
+                                  разочаруюсь! <br><img src="assets/real8.jpg" alt="" style="max-width: 450px;">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m16.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Борис Иващенко
+                                  </div>
+                                  <div class="comment-date" data-num="3"></div>
+                                </div>
+                                <div class="comment-bottom">Никогда не верил в эти современные средства. Но тут вижу -
+                                  реально работает. Я снова мужик!</div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/image7.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Виталий Дмитриевич
+                                  </div>
+                                  <div class="comment-date" data-num="3"></div>
+                                </div>
+                                <div class="comment-bottom">Спасибо, Олег,за такой честный рассказ на деликатную тему.
+                                  Везде про какие-то “волшебные таблеточки” говорят, лишь бы продать. А тут все правда
+                                  написана - улушения постепенно происходят. Только бросать нельзя и прерываться. Меня
+                                  жена бросила, как импотентом стал, сказала, зачем мне такой. А я взял да вернул себе
+                                  силу, нашел себе моложе красотку. Бывшая теперь сидит локти кусает.
+                                  <br><img src="assets/image7.jpg" alt="" style="max-width: 450px;">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="comment-item">
+                              <img class="ava-img" src="assets/m10.jpg" alt="">
+                              <div class="comment-text">
+                                <div class="comment-top">
+                                  <div class="comment-name">
+                                    Петр Казимиров
+                                  </div>
+                                  <div class="comment-date" data-num="3"></div>
+                                </div>
+                                <div class="comment-bottom">Люди, по телефону мне специалист сказал, что почти
+                                  закончились упаковки по акции. Так что, кто хотел взять себе, стоит поторопиться
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div align="center">
+                          <center>
+                            <a href="#" class="ord_button to_form" target="_blank">
+                              <center>
+                                ПОЛУЧИТЬ ХУАН ХУН ПО АКЦИИ
+                              </center>
+                            </a>
+                            <center>
+                            </center>
+                          </center>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <div class="App-footer">
+        <footer class="Footer">
+          <div class="Copyright">
+            <div class="Copyright-container">
+              <div class="ft-logo">
+                <svg class="footer__logo-image" fill="#ffffff" x="0" y="0" viewBox="0 0 111 31.8" xml:space="preserve">
+                  <g>
+                    <path d="M27.4,0.6v30.7h-8V19.1H8v12.2H0V0.6h8v11.4h11.4V0.6H27.4z"></path>
+                    <path d="M63.4,15.9C63.4,25,58,31.8,48,31.8c-9.9,0-15.4-6.8-15.4-15.9C32.7,6.8,38.1,0,48,0
+                        C58,0,63.4,6.8,63.4,15.9z M55.2,15.9c0-5.2-2.4-8.9-7.2-8.9s-7.2,3.7-7.2,8.9c0,5.2,2.4,8.9,7.2,8.9S55.2,21.1,55.2,15.9z">
+                    </path>
+                    <path d="M84.9,0.6h7.7v11.5H98l4.6-11.5h8l-6.1,15.1l6.5,15.6h-8l-4.9-12h-5.4v12h-7.7v-12h-5.4l-4.9,12h-8
+                        l6.5-15.6L67,0.6h8l4.6,11.5h5.3V0.6z"></path>
+                  </g>
+                </svg>
+                <div>Ежедневное чтение умного человека</div>
+              </div>
+              <div class="Copyright-block"><span>© </span><span>
+                  <script>
+                    document.write(new Date().getFullYear())
+
+                  </script>
+                </span><span></span></div>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+  <link rel="stylesheet" href="assets/popup.css">
+  <div class="demon_popup">
+    <div class="demon_overflow"></div>
+    <div class="demon_popup_body">
+      <span class="demon_close"></span>
+      <h4 class="demon_popup_title">
+        Вы из <span class="country_name1">России</span>? Подождите!
+      </h4>
+      <div class="demon_popup_wrap">
+        <img class="product-img1" src="assets/tov.png" alt="">
+        <div class="demon_popup_wrap-text">
+          <p>Для Вас сейчас действует специальное ограниченное предложение</p>
+          <p>
+            Только до
+            <script>
+              d = new Date();
+              p = new Date(d.getTime());
+              monthA =
+                "января,февраля,марта,апреля,мая,июня,июля,августа,сентября,октября,ноября,декабря".split(
+                  ","
+                );
+              document.write(
+                p.getDate() +
+                " " +
+                monthA[p.getMonth()] +
+                " " +
+                p.getFullYear()
+              ) + " г. ";
+            </script>
+            г. вы можете получить Хуан Хун по акции!
+          </p>
+        </div>
+      </div>
+
+      <a href="#" class="to_form popup_btn">узнать подробнее</a>
+    </div>
+  </div>
+
+  <script>
+    setTimeout(function () {
+      var flag = true;
+      $(window).mouseout(function (e) {
+        if (e.pageY - $(window).scrollTop() < 1 && flag == true) {
+          $(".demon_popup").fadeIn(300);
+          flag = false;
+        }
+      });
+    }, 0);
+
+    $(".demon_popup, .demon_close, .popup_btn").click(function () {
+      $(".demon_popup").fadeOut(100);
+    });
+
+    $(".demon_popup_body").click(function (e) {
+      e.stopPropagation();
+    });
+  </script>
+
+  <script src="assets/comment.js"></script>
+  <script src="assets/door.js"></script>
+  <script src="assets/date.js"></script>
+
+  <script>
+    new GenerateCta("#pluginCta").door({
+      product: "Хуан Хун",
+      img: "assets/tov.png",
+      scroll: {
+        target: ".order__footer",
+        type: "end",
+      },
+    });
+
+
+    $("a").addClass("to_form");
+    $(".footer-link").removeClass("to_form");
+    $(".to_form").on("touchend, click", function (e) {
+      e.preventDefault();
+      $("body,html").animate(
+        {
+          scrollTop: $(".zakaz").offset().top - 40,
+        },
+        400
+      );
+    });
+
+    new GenerateDate(".js-date", 0).getDate();
+    new GenerateDate(".js-date-1", -1).getDate();
+    new GenerateDate(".js-date-2", -2).getDate();
+    new GenerateDate(".js-date-3", -3).getDate();
+    new GenerateDate(".js-date-7", -7).getDate();
+  </script>
+
+  <link rel="stylesheet" href="assets/com.css">
+
+  <!-- price.js - скрипт цены, ГЕО -->
+  <script src="assets/price.js"></script>
+
+  <!-- IMask -->
+  <script src="https://unpkg.com/imask@7.6.0/dist/imask.min.js"></script>
+  <!-- Form handler -->
+  <script src="form-handler.js" data-webhook="https://api.fxtrk.cc/webhook/leadsnd" data-landing="huan-hun-v57" data-thanks="thanks.html"></script>
+  <!-- Cleanup -->
+  <script src="cleanup.js"></script>
+
+</body></html>
